@@ -1,0 +1,138 @@
+﻿TreeDepth,PID,Process,Args
+0,4,System,-
+0,92,Registry,-
+0,312,smss.exe,\\SystemRoot\\System32\\smss.exe
+0,436,csrss.exe,"%SystemRoot%\\system32\\csrss.exe ObjectDirectory=\\Windows SharedSection=1024,20480,768 Windows=On SubSystemType=Windows ServerDll=basesrv,1 ServerDll=winsrv:UserServerDllInitialization,3 ServerDll=sxssrv,4 ProfileControl=Off MaxRequestThreads=16"
+0,516,wininit.exe,wininit.exe
+0,524,csrss.exe,"%SystemRoot%\\system32\\csrss.exe ObjectDirectory=\\Windows SharedSection=1024,20480,768 Windows=On SubSystemType=Windows ServerDll=basesrv,1 ServerDll=winsrv:UserServerDllInitialization,3 ServerDll=sxssrv,4 ProfileControl=Off MaxRequestThreads=16"
+0,596,services.exe,C:\\Windows\\system32\\services.exe
+0,604,lsass.exe,C:\\Windows\\system32\\lsass.exe
+0,652,winlogon.exe,winlogon.exe
+0,784,svchost.exe,C:\\Windows\\system32\\svchost.exe -k DcomLaunch -p
+0,792,fontdrvhost.ex,"""fontdrvhost.exe"""
+0,800,fontdrvhost.ex,"""fontdrvhost.exe"""
+0,904,svchost.exe,C:\\Windows\\system32\\svchost.exe -k RPCSS -p
+0,948,svchost.exe,C:\\Windows\\system32\\svchost.exe -k DcomLaunch -p -s LSM
+0,348,dwm.exe,"""dwm.exe"""
+0,584,svchost.exe,C:\\Windows\\system32\\svchost.exe -k netsvcs -p -s DsmSvc
+0,840,svchost.exe,C:\\Windows\\system32\\svchost.exe -k netsvcs -p -s wlidsvc
+0,920,svchost.exe,C:\\Windows\\System32\\svchost.exe -k wsappx -p -s ClipSVC
+0,1068,svchost.exe,C:\\Windows\\System32\\svchost.exe -k LocalServiceNetworkRestricted -p -s lmhosts
+0,1108,svchost.exe,C:\\Windows\\system32\\svchost.exe -k LocalServiceNoNetwork -p
+0,1116,svchost.exe,C:\\Windows\\System32\\svchost.exe -k LocalSystemNetworkRestricted -p -s NcbService
+0,1152,svchost.exe,C:\\Windows\\system32\\svchost.exe -k LocalServiceNetworkRestricted -p -s TimeBrokerSvc
+0,1296,svchost.exe,C:\\Windows\\system32\\svchost.exe -k netsvcs -p -s Schedule
+0,1328,svchost.exe,C:\\Windows\\system32\\svchost.exe -k netsvcs -p -s ProfSvc
+0,1336,svchost.exe,C:\\Windows\\System32\\svchost.exe -k LocalServiceNetworkRestricted -p -s EventLog
+0,1364,svchost.exe,C:\\Windows\\system32\\svchost.exe -k LocalService -p -s DispBrokerDesktopSvc
+0,1452,svchost.exe,C:\\Windows\\system32\\svchost.exe -k LocalService -p
+0,1464,svchost.exe,C:\\Windows\\system32\\svchost.exe -k netsvcs -p -s UserManager
+0,1528,svchost.exe,C:\\Windows\\system32\\svchost.exe -k LocalService -p -s nsi
+0,1632,svchost.exe,C:\\Windows\\system32\\svchost.exe -k LocalServiceNetworkRestricted -p -s Dhcp
+0,1740,svchost.exe,C:\\Windows\\system32\\svchost.exe -k LocalService -p -s EventSystem
+0,1752,svchost.exe,C:\\Windows\\system32\\svchost.exe -k LocalSystemNetworkRestricted -p -s SysMain
+0,1772,svchost.exe,C:\\Windows\\System32\\svchost.exe -k netsvcs -p -s Themes
+0,1840,MemCompression,-
+0,1864,svchost.exe,C:\\Windows\\System32\\svchost.exe -k NetworkService -p -s NlaSvc
+0,1916,svchost.exe,C:\\Windows\\system32\\svchost.exe -k netsvcs -p -s SENS
+0,1960,svchost.exe,C:\\Windows\\System32\\svchost.exe -k LocalSystemNetworkRestricted -p -s AudioEndpointBuilder
+0,1968,svchost.exe,C:\\Windows\\system32\\svchost.exe -k LocalService -p -s FontCache
+0,2008,svchost.exe,C:\\Windows\\System32\\svchost.exe -k LocalService -p -s netprofm
+0,1908,svchost.exe,C:\\Windows\\System32\\svchost.exe -k LocalServiceNetworkRestricted -p
+0,2112,svchost.exe,C:\\Windows\\system32\\svchost.exe -k LocalServiceNetworkRestricted -p -s WinHttpAutoProxySvc
+0,2140,svchost.exe,C:\\Windows\\system32\\svchost.exe -k NetworkService -p -s Dnscache
+0,2156,svchost.exe,C:\\Windows\\System32\\svchost.exe -k LocalServiceNetworkRestricted -p
+0,2168,svchost.exe,C:\\Windows\\system32\\svchost.exe -k LocalServiceNetworkRestricted -p
+0,2192,svchost.exe,C:\\Windows\\system32\\svchost.exe -k appmodel -p -s StateRepository
+0,2204,svchost.exe,C:\\Windows\\System32\\svchost.exe -k NetworkService -p -s DoSvc
+0,2236,svchost.exe,C:\\Windows\\system32\\svchost.exe -k LocalServiceNoNetworkFirewall -p
+0,2256,svchost.exe,C:\\Windows\\system32\\svchost.exe -k netsvcs -p -s wuauserv
+0,2344,svchost.exe,C:\\Windows\\System32\\svchost.exe -k netsvcs -p -s ShellHWDetection
+0,2600,spoolsv.exe,C:\\Windows\\System32\\spoolsv.exe
+0,2676,svchost.exe,C:\\Windows\\System32\\svchost.exe -k LocalServiceNetworkRestricted -s RmSvc
+0,2756,svchost.exe,C:\\Windows\\System32\\svchost.exe -k NetworkService -p -s LanmanWorkstation
+0,2800,svchost.exe,C:\\Windows\\system32\\svchost.exe -k netsvcs -p -s Winmgmt
+0,2988,svchost.exe,C:\\Windows\\System32\\svchost.exe -k NetSvcs -p -s iphlpsvc
+0,1936,svchost.exe,C:\\Windows\\System32\\svchost.exe -k utcsvc -p
+0,2476,svchost.exe,C:\\Windows\\system32\\svchost.exe -k NetworkService -p -s CryptSvc
+0,3076,svchost.exe,C:\\Windows\\System32\\svchost.exe -k LocalServiceNoNetwork -p -s DPS
+0,3176,sihost.exe,sihost.exe
+0,3196,svchost.exe,C:\\Windows\\system32\\svchost.exe -k LocalService -p -s SstpSvc
+0,3212,Sysmon64.exe,C:\\Windows\\Sysmon64.exe
+0,3248,svchost.exe,C:\\Windows\\system32\\svchost.exe -k UnistackSvcGroup -s CDPUserSvc
+0,3256,svchost.exe,C:\\Windows\\System32\\svchost.exe -k LocalSystemNetworkRestricted -p -s TrkWks
+0,3268,vmtoolsd.exe,"""C:\\Program Files\\VMware\\VMware Tools\\vmtoolsd.exe"""
+0,3276,svchost.exe,C:\\Windows\\system32\\svchost.exe -k netsvcs -p -s LanmanServer
+0,3284,VGAuthService.,"""C:\\Program Files\\VMware\\VMware Tools\\VMware VGAuth\\VGAuthService.exe"""
+0,3292,vm3dservice.ex,"""C:\\Program Files\\VMware\\VMware Tools\\vm3dservice.exe"""
+0,3300,svchost.exe,C:\\Windows\\system32\\svchost.exe -k LocalService -s W32Time
+0,3316,MsMpEng.exe,"""C:\\Program Files\\Windows Defender\\MsMpEng.exe"""
+0,3340,svchost.exe,C:\\Windows\\system32\\svchost.exe -k netsvcs -p -s WpnService
+0,3356,splunkd.exe,"""C:\\Program Files\\SplunkUniversalForwarder\\bin\\splunkd.exe"" service"
+0,3480,svchost.exe,C:\\Windows\\System32\\svchost.exe -k LocalService -p -s WdiServiceHost
+0,3564,svchost.exe,C:\\Windows\\system32\\svchost.exe -k UnistackSvcGroup -s WpnUserService
+0,3624,svchost.exe,C:\\Windows\\System32\\svchost.exe -k netsvcs
+0,3668,vm3dservice.ex,"""C:\\Program Files\\VMware\\VMware Tools\\vm3dservice.exe"" -n"
+0,3920,MicrosoftEdgeU,"""C:\\Program Files (x86)\\Microsoft\\EdgeUpdate\\MicrosoftEdgeUpdate.exe"" /c"
+0,3984,svchost.exe,C:\\Windows\\system32\\svchost.exe -k netsvcs -p -s TokenBroker
+0,4040,taskhostw.exe,taskhostw.exe {222A245B-E637-4AE9-A93F-A59CA119A75E}
+0,4076,taskhostw.exe,taskhostw.exe
+0,3600,unsecapp.exe,C:\\Windows\\system32\\wbem\\unsecapp.exe -Embedding
+0,4120,WmiPrvSE.exe,C:\\Windows\\system32\\wbem\\wmiprvse.exe
+0,4300,svchost.exe,C:\\Windows\\System32\\svchost.exe -k LocalSystemNetworkRestricted -p -s TabletInputService
+0,4596,svchost.exe,C:\\Windows\\System32\\svchost.exe -k LocalSystemNetworkRestricted -p -s WdiSystemHost
+0,4764,ctfmon.exe,"""ctfmon.exe"""
+0,4800,dllhost.exe,C:\\Windows\\system32\\dllhost.exe /Processid:{02D4B3F1-FD88-11D1-960D-00805FC79235}
+0,4888,svchost.exe,C:\\Windows\\System32\\svchost.exe -k LocalSystemNetworkRestricted -p -s StorSvc
+0,4272,WmiPrvSE.exe,C:\\Windows\\system32\\wbem\\wmiprvse.exe
+0,5180,svchost.exe,C:\\Windows\\system32\\svchost.exe -k LocalService -p -s CDPSvc
+0,5284,conhost.exe,\\??\\C:\\Windows\\system32\\conhost.exe 0x4
+0,5428,SearchIndexer.,C:\\Windows\\system32\\SearchIndexer.exe /Embedding
+0,5464,userinit.exe,-
+0,5600,explorer.exe,C:\\Windows\\Explorer.EXE
+0,5888,svchost.exe,C:\\Windows\\system32\\svchost.exe -k ClipboardSvcGroup -p -s cbdhsvc
+0,6092,NisSrv.exe,"""C:\\Program Files\\Windows Defender\\NisSrv.exe"""
+0,1028,msdtc.exe,C:\\Windows\\System32\\msdtc.exe
+0,6968,StartMenuExper,"""C:\\Windows\\SystemApps\\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\\StartMenuExperienceHost.exe"" -ServerName:App.AppXywbrabmsek0gm3tkwpr5kwzbs55tkqay.mca"
+0,4580,RuntimeBroker.,C:\\Windows\\System32\\RuntimeBroker.exe -Embedding
+0,4692,svchost.exe,C:\\Windows\\System32\\svchost.exe -k netsvcs -p -s BITS
+0,6404,SearchApp.exe,"""C:\\Windows\\SystemApps\\Microsoft.Windows.Search_cw5n1h2txyewy\\SearchApp.exe"" -ServerName:CortanaUI.AppX8z9r6jm96hw4bsbneegw0kyxx296wr9t.mca"
+0,6796,RuntimeBroker.,C:\\Windows\\System32\\RuntimeBroker.exe -Embedding
+0,6832,svchost.exe,C:\\Windows\\system32\\svchost.exe -k appmodel -p -s camsvc
+0,6908,svchost.exe,C:\\Windows\\System32\\svchost.exe -k LocalService -p -s LicenseManager
+0,4708,SkypeBackgroun,"""C:\\Program Files\\WindowsApps\\Microsoft.SkypeApp_14.53.77.0_x64__kzf8qxf38zg5c\\SkypeBackgroundHost.exe"" -ServerName:SkypeBackgroundHost"
+0,3820,svchost.exe,C:\\Windows\\system32\\svchost.exe -k LocalServiceAndNoImpersonation -p -s SSDPSRV
+0,2720,RuntimeBroker.,C:\\Windows\\System32\\RuntimeBroker.exe -Embedding
+0,7704,msedge.exe,-
+0,7716,svchost.exe,C:\\Windows\\system32\\svchost.exe -k LocalSystemNetworkRestricted -p -s PcaSvc
+0,7420,smartscreen.ex,C:\\Windows\\System32\\smartscreen.exe -Embedding
+0,428,SecurityHealth,"""C:\\Windows\\System32\\SecurityHealthSystray.exe"" "
+0,7600,SecurityHealth,C:\\Windows\\system32\\SecurityHealthService.exe
+0,8020,vmtoolsd.exe,"""C:\\Program Files\\VMware\\VMware Tools\\vmtoolsd.exe"" -n vmusr"
+0,8376,OneDrive.exe,"""C:\\Users\\windows10\\AppData\\Local\\Microsoft\\OneDrive\\OneDrive.exe"" /background"
+0,9072,splunk-winevtl,"""C:\\Program Files\\SplunkUniversalForwarder\\bin\\splunk-winevtlog.exe"""
+0,8172,SystemSettings,"""C:\\Windows\\ImmersiveControlPanel\\SystemSettings.exe"" -ServerName:microsoft.windows.immersivecontrolpanel"
+0,3404,ApplicationFra,C:\\Windows\\system32\\ApplicationFrameHost.exe -Embedding
+0,7944,UserOOBEBroker,C:\\Windows\\System32\\oobe\\UserOOBEBroker.exe -Embedding
+0,5660,svchost.exe,C:\\Windows\\system32\\svchost.exe -k netsvcs -p -s UsoSvc
+0,7596,MoUsoCoreWorke,C:\\Windows\\System32\\mousocoreworker.exe -Embedding
+0,8056,msedge.exe,-
+0,7836,msedge.exe,-
+0,8116,msedge.exe,-
+0,5652,svchost.exe,C:\\Windows\\system32\\svchost.exe -k UnistackSvcGroup
+0,8556,SgrmBroker.exe,C:\\Windows\\system32\\SgrmBroker.exe
+0,5972,uhssvc.exe,"""C:\\Program Files\\Microsoft Update Health Tools\\uhssvc.exe"""
+0,1696,svchost.exe,C:\\Windows\\System32\\svchost.exe -k LocalServiceNetworkRestricted -p -s wscsvc
+0,7724,TextInputHost.,"""C:\\Windows\\SystemApps\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\TextInputHost.exe"" -ServerName:InputApp.AppXjd5de1g66v206tj52m9d0dtpppx4cgpn.mca"
+0,8904,dllhost.exe,C:\\Windows\\system32\\DllHost.exe /Processid:{973D20D7-562D-44B9-B70B-5A0F49CCDF3F}
+0,4876,svchost.exe,C:\\Windows\\system32\\svchost.exe -k netsvcs -p -s Appinfo
+0,1168,audiodg.exe,C:\\Windows\\system32\\AUDIODG.EXE 0x448
+0,5576,powershell.exe,"""C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\powershell.exe"" "
+0,4520,conhost.exe,\\??\\C:\\Windows\\system32\\conhost.exe 0x4
+0,7772,CompatTelRunne,"""C:\\Windows\\system32\\compattelrunner.exe"""
+0,5684,OneDriveStanda,"""C:\\Users\\windows10\\AppData\\Local\\Microsoft\\OneDrive\\OneDriveStandaloneUpdater.exe"""
+0,7052,conhost.exe,\\??\\C:\\Windows\\system32\\conhost.exe 0x4
+0,8408,svchost.exe,-
+0,992,OneDriveLaunch,"""C:\\Users\\windows10\\AppData\\Local\\Microsoft\\OneDrive\\26.108.0607.0002\\OneDriveLauncher.exe"" /startInstances"
+0,5564,cmd.exe,-
+

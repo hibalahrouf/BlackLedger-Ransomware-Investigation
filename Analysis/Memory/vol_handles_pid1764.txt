@@ -1,0 +1,606 @@
+﻿Volatility 3 Framework 2.28.2
+
+PID	Process	Offset	HandleValue	Type	GrantedAccess	Name
+
+1764	powershell.exe	0xbd0ca95970e0	0x4	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca959e360	0x8	Event	0x1f0003	-
+1764	powershell.exe	0xbd0caa77b900	0xc	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cabe58980	0x10	IoCompletion	0x1f0003	-
+1764	powershell.exe	0xbd0cabeced20	0x14	TpWorkerFactory	0xf00ff	-
+1764	powershell.exe	0xbd0ca958ef50	0x18	IRTimer	0x100002	-
+1764	powershell.exe	0xbd0caa780080	0x1c	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0ca958f390	0x20	IRTimer	0x100002	-
+1764	powershell.exe	0xbd0caa782440	0x24	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cabe571d0	0x28	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe57470	0x2c	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe58350	0x30	EtwRegistration	0x804	-
+1764	powershell.exe	0xe00801215920	0x34	Directory	0x3	KnownDlls
+1764	powershell.exe	0xbd0ca959f2e0	0x38	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca95a3b60	0x3c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cab7c3e60	0x40	File	0x100020	\Device\HarddiskVolume3\Windows\System32
+1764	powershell.exe	0xe00808888cb0	0x44	Key	0x20019	MACHINE
+1764	powershell.exe	0xbd0cab7c1de0	0x48	File	0x12019f	\Device\ConDrv\Reference
+1764	powershell.exe	0xbd0cac008ce0	0x4c	ALPC Port	0x1f0001	-
+1764	powershell.exe	0xbd0ca5f73390	0x50	File	0x12019f	\Device\ConDrv\Connect
+1764	powershell.exe	0xbd0cab7b9a40	0x54	File	0x12019f	\Device\ConDrv\Input
+1764	powershell.exe	0xbd0cab7bc2e0	0x58	File	0x12019f	\Device\ConDrv\Output
+1764	powershell.exe	0xbd0cab7bc2e0	0x5c	File	0x12019f	\Device\ConDrv\Output
+1764	powershell.exe	0xbd0ca9d3d970	0x60	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cab285c10	0x64	Mutant	0x1f0001	SM0:1764:304:WilStaging_02
+1764	powershell.exe	0xe008034fe660	0x68	Directory	0xf	BaseNamedObjects
+1764	powershell.exe	0xbd0cac0625d0	0x6c	Semaphore	0x1f0003	SM0:1764:304:WilStaging_02_p0
+1764	powershell.exe	0xbd0cac061d10	0x70	Semaphore	0x1f0003	SM0:1764:304:WilStaging_02_p0h
+1764	powershell.exe	0xbd0ca9d3bf30	0x74	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9d3deb0	0x78	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9d3ed90	0x7c	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9d3ef40	0x80	IoCompletion	0x1f0003	-
+1764	powershell.exe	0xbd0cabc8ab70	0x84	TpWorkerFactory	0xf00ff	-
+1764	powershell.exe	0xbd0cac202640	0x88	IRTimer	0x100002	-
+1764	powershell.exe	0xbd0ca4a49f40	0x8c	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cac203300	0x90	IRTimer	0x100002	-
+1764	powershell.exe	0xbd0ca5fda5e0	0x94	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cabc8c340	0x98	Process	0x1f3fff	powershell.exe Pid 1764
+1764	powershell.exe	0xe008088b7470	0x9c	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\OLE
+1764	powershell.exe	0xbd0ca9d3f570	0xa0	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cab943d40	0xa4	File	0x100001	\Device\HarddiskVolume3\Windows\System32\WindowsPowerShell\v1.0\fr-FR\powershell.exe.mui
+1764	powershell.exe	0xe0080b160160	0xa8	Key	0x1	MACHINE\SYSTEM\CONTROLSET001\CONTROL\SESSION MANAGER
+1764	powershell.exe	0xbd0cabbf7e60	0xac	Event	0x1f0003	-
+1764	powershell.exe	0xe0080b15bc50	0xb0	Key	0x20019	MACHINE\SYSTEM\CONTROLSET001\CONTROL\NLS\SORTING\VERSIONS
+1764	powershell.exe	0xbd0cabbf7ce0	0xb4	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca4d35180	0xb8	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0ca9d3e770	0xbc	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9d3e5b0	0xc0	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9d3f3b0	0xc4	EtwRegistration	0x804	-
+1764	powershell.exe	0xe0080b163570	0xc8	Key	0x9	MACHINE\SOFTWARE\MICROSOFT\WINDOWS NT\CURRENTVERSION\IMAGE FILE EXECUTION OPTIONS
+1764	powershell.exe	0xbd0cabbf7c60	0xcc	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca9d3f480	0xd0	IoCompletion	0x1f0003	-
+1764	powershell.exe	0xbd0ca5e99210	0xd4	WindowStation	0xf016e	Service-0x0-3e7$
+1764	powershell.exe	0xbd0ca5dcec70	0xd8	Desktop	0xf00cf	Default
+1764	powershell.exe	0xbd0ca5e99210	0xdc	WindowStation	0xf016e	Service-0x0-3e7$
+1764	powershell.exe	0xe008088b7690	0xe0	Key	0x20019	USER\.DEFAULT\SOFTWARE\CLASSES\LOCAL SETTINGS\SOFTWARE\MICROSOFT
+1764	powershell.exe	0xe008088b69d0	0xe4	Key	0x20019	USER\.DEFAULT\SOFTWARE\CLASSES\LOCAL SETTINGS
+1764	powershell.exe	0xbd0cabbf7560	0xe8	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca9d3e3f0	0xec	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9d3e150	0xf0	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9d3e230	0xf4	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabbf75e0	0xf8	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf8a60	0xfc	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf8e60	0x100	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf8ce0	0x104	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf87e0	0x108	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf86e0	0x10c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca9d3f730	0x110	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9d3fe30	0x114	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9d3fc70	0x118	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9d40ed0	0x11c	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9d3f810	0x120	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9d3f9d0	0x124	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9d3fb90	0x128	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9d3fd50	0x12c	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9d3ff10	0x130	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9d41a30	0x134	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9d415d0	0x138	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9d416b0	0x13c	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9d41e90	0x140	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9d41bf0	0x144	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9d41f70	0x148	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cac0632d0	0x14c	Mutant	0x1f0001	-
+1764	powershell.exe	0xe008088b6bf0	0x150	Key	0x20019	MACHINE\SYSTEM\CONTROLSET001\CONTROL\NLS\SORTING\IDS
+1764	powershell.exe	0xbd0cac0634b0	0x154	Mutant	0x1f0001	-
+1764	powershell.exe	0xbd0ca9d41250	0x158	EtwRegistration	0x804	-
+1764	powershell.exe	0xe0080b15c3c0	0x15c	Key	0xf003f	USER\.DEFAULT
+1764	powershell.exe	0xbd0ca9a90550	0x160	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9a8eb10	0x164	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9a91430	0x168	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9a90ef0	0x16c	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9a917b0	0x170	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9a90390	0x174	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9a90470	0x178	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9a908d0	0x17c	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabbf8460	0x180	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf8ee0	0x184	Event	0x1f0003	-
+1764	powershell.exe	0xe00806b82380	0x188	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\.NETFRAMEWORK
+1764	powershell.exe	0xbd0cabbf8d60	0x18c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca9a90630	0x190	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9a909b0	0x194	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe595b0	0x198	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe59150	0x19c	EtwRegistration	0x804	-
+1764	powershell.exe	0xe00804bad6b0	0x1a0	Directory	0xf000f	-
+1764	powershell.exe	0xe00809bbbf10	0x1a4	Section	0xf0007	Cor_Private_IPCBlock_v4_1764
+1764	powershell.exe	0xe00809bbc750	0x1a8	Section	0xf0007	Cor_SxSPublic_IPCBlock
+1764	powershell.exe	0xbd0cabbf8360	0x1ac	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf84e0	0x1b0	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0639b0	0x1b4	Mutant	0x1f0001	-
+1764	powershell.exe	0xbd0cabbf9160	0x1b8	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf8660	0x1bc	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf8be0	0x1c0	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf8960	0x1c4	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf8de0	0x1c8	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf81e0	0x1cc	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf88e0	0x1d0	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf8860	0x1d4	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf8260	0x1d8	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf82e0	0x1dc	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac063a50	0x1e0	Mutant	0x1f0001	-
+1764	powershell.exe	0xbd0cab4b5080	0x1e4	Thread	0x1fffff	Tid 3744 Pid 1764
+1764	powershell.exe	0xbd0caa2d1080	0x1e8	Thread	0x1fffff	Tid 2076 Pid 1764
+1764	powershell.exe	0xbd0cabbf8560	0x1ec	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf89e0	0x1f0	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf8ae0	0x1f4	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf8fe0	0x1f8	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf8b60	0x1fc	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf8c60	0x200	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf8760	0x204	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf8f60	0x208	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf9060	0x20c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf90e0	0x210	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf83e0	0x214	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf85e0	0x218	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf9a60	0x21c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf9260	0x220	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf9b60	0x224	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf96e0	0x228	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca3eb6f20	0x22c	Event	0x100001	LowMemoryCondition
+1764	powershell.exe	0xbd0cabbf9d60	0x230	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf9ae0	0x234	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf93e0	0x238	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf9860	0x23c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf9460	0x240	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf91e0	0x244	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf9be0	0x248	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf9e60	0x24c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabc7a080	0x250	Thread	0x1fffff	Tid 5828 Pid 1764
+1764	powershell.exe	0xbd0cabbf95e0	0x254	Event	0x1f0003	-
+1764	powershell.exe	0xe008088b9120	0x258	Key	0x20019	USER\.DEFAULT\CONTROL PANEL\INTERNATIONAL
+1764	powershell.exe	0xbd0ca95917e0	0x25c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca959ee60	0x260	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca9f921e0	0x264	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabe59230	0x268	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabbf9fe0	0x26c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabe59e70	0x270	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe59310	0x274	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe59d90	0x278	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe594d0	0x27c	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabbf9760	0x280	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabc7a080	0x284	Thread	0x1fffff	Tid 5828 Pid 1764
+1764	powershell.exe	0xbd0cab949360	0x288	File	0x100001	\Device\CNG
+1764	powershell.exe	0xbd0cab84ee60	0x28c	File	0x16019f	\Device\Afd\Endpoint
+1764	powershell.exe	0xbd0cabbf97e0	0x290	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf94e0	0x294	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0631b0	0x298	Event	0x1f0003	CPFATE_1764_v4.0.30319
+1764	powershell.exe	0xbd0cabbf9660	0x29c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbf98e0	0x2a0	Event	0x1f0003	-
+1764	powershell.exe	0xbd0caa774e90	0x2a4	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xe00803f817e0	0x2a8	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\FUSION\PUBLISHERPOLICY\DEFAULT
+1764	powershell.exe	0xbd0cabbf9f60	0x2ac	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabe59bd0	0x2b0	EtwRegistration	0x804	-
+1764	powershell.exe	0xe008038708b0	0x2b4	Section	0x4	__ComCatalogCache__
+1764	powershell.exe	0xbd0cabe5af10	0x2b8	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5a9d0	0x2bc	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5bed0	0x2c0	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabbf9960	0x2c4	Semaphore	0x100003	-
+1764	powershell.exe	0xbd0cabbf9ee0	0x2c8	Semaphore	0x100003	-
+1764	powershell.exe	0xbd0cabbf9ce0	0x2cc	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cab9472e0	0x2d0	File	0x100003	\Device\KsecDD
+1764	powershell.exe	0xbd0cabe5b290	0x2d4	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5c090	0x2d8	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cab7bd320	0x2dc	File	0x100001	\Device\KsecDD
+1764	powershell.exe	0xe0080b164780	0x2e0	Key	0xf003f	MACHINE\SOFTWARE\CLASSES
+1764	powershell.exe	0xbd0cabe5b8b0	0x2e4	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca3eb6fa0	0x2e8	Event	0x100001	MaximumCommitCondition
+1764	powershell.exe	0xe00806b825a0	0x2ec	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\WINDOWSRUNTIME
+1764	powershell.exe	0xe00806b826b0	0x2f0	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\WINDOWSRUNTIME\ACTIVATABLECLASSID
+1764	powershell.exe	0xbd0cabbf99e0	0x2f4	Event	0x1f0003	-
+1764	powershell.exe	0xe00806b82d10	0x2f8	Key	0x10	USER\.DEFAULT\SOFTWARE\CLASSES
+1764	powershell.exe	0xbd0cabbf92e0	0x2fc	Event	0x1f0003	-
+1764	powershell.exe	0xbd0caa2d1080	0x300	Thread	0x1fffff	Tid 2076 Pid 1764
+1764	powershell.exe	0xbd0cabf1bda0	0x304	ALPC Port	0x1f0001	-
+1764	powershell.exe	0xbd0ca9f79a60	0x308	Event	0x1f0003	-
+1764	powershell.exe	0xe008088b9ab0	0x30c	Key	0xf003f	MACHINE\SOFTWARE\CLASSES
+1764	powershell.exe	0xbd0caadb1de0	0x310	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabf1fdc0	0x314	ALPC Port	0x1f0001	OLE0EFE7841478D956E1E0324B78D6D
+1764	powershell.exe	0xbd0caa7ccce0	0x318	Event	0x1f0003	-
+1764	powershell.exe	0xbd0caa572080	0x31c	Thread	0x1fffff	Tid 3376 Pid 1764
+1764	powershell.exe	0xbd0cabbf9360	0x320	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca91fb280	0x324	IRTimer	0x100003	-
+1764	powershell.exe	0xbd0caa7c8f60	0x32c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca9b9bd80	0x330	ALPC Port	0x1f0001	-
+1764	powershell.exe	0xbd0cabe5b370	0x334	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5a650	0x338	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5a730	0x33c	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cac02d760	0x340	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac02ec60	0x344	Semaphore	0x1f0003	-
+1764	powershell.exe	0xbd0cac02ede0	0x348	Semaphore	0x1f0003	-
+1764	powershell.exe	0xbd0cabe5ab80	0x34c	IoCompletion	0x1f0003	-
+1764	powershell.exe	0xbd0cac02f9e0	0x350	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac02ffe0	0x354	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac02fa60	0x358	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac02f960	0x35c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0bb080	0x360	Thread	0x1fffff	Tid 3044 Pid 1764
+1764	powershell.exe	0xbd0cac02f8e0	0x364	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac02f760	0x368	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac02fc60	0x36c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac02fee0	0x370	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0b9080	0x374	Thread	0x1fffff	Tid 4680 Pid 1764
+1764	powershell.exe	0xbd0cabe5b6f0	0x378	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca8f3b8f0	0x37c	File	0x100001	\Device\HarddiskVolume3\Windows\System32\fr-FR\winnlsres.dll.mui
+1764	powershell.exe	0xe0080b15fd20	0x380	Key	0xf003f	MACHINE
+1764	powershell.exe	0xbd0cabe4cc70	0x384	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5bd10	0x388	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cab7be840	0x38c	File	0x120089	\Device\HarddiskVolume3\Windows\Microsoft.NET\assembly\GAC_MSIL\System.Management.Automation.Resources\v4.0_3.0.0.0_fr_31bf3856ad364e35\System.Management.Automation.Resources.dll
+1764	powershell.exe	0xe0080b10d6b0	0x390	Section	0xf0005	-
+1764	powershell.exe	0xbd0cabe5a8f0	0x394	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5a810	0x398	EtwRegistration	0x804	-
+1764	powershell.exe	0xe0080386ee70	0x39c	Section	0x6	windows_shell_global_counters
+1764	powershell.exe	0xbd0cabe5b450	0x3a0	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5c170	0x3a4	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5d3d0	0x3a8	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5ce90	0x3ac	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cac02f2e0	0x3b0	Semaphore	0x100003	-
+1764	powershell.exe	0xbd0cac02fb60	0x3b4	Semaphore	0x100003	-
+1764	powershell.exe	0xbd0cabe5aab0	0x3b8	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5b990	0x3bc	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5ac70	0x3c0	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5b530	0x3c4	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5ba70	0x3c8	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5b610	0x3cc	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5ad50	0x3d0	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5b7d0	0x3d4	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5ae30	0x3d8	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5b0d0	0x3dc	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5bb50	0x3e0	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5bc30	0x3e4	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5bdf0	0x3e8	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5b1b0	0x3ec	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5c330	0x3f0	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5c250	0x3f4	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5c410	0x3f8	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5c950	0x3fc	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5c790	0x404	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5d210	0x408	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe5d130	0x40c	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cac02f660	0x410	Event	0x1f0003	-
+1764	powershell.exe	0xe00806b80e40	0x414	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\WINDOWS\CURRENTVERSION\EXPLORER\FOLDERDESCRIPTIONS\{D65231B0-B2F1-4857-A4CE-A8E7C6EA7D27}\PROPERTYBAG
+1764	powershell.exe	0xbd0cabe5c4f0	0x418	EtwRegistration	0x804	-
+1764	powershell.exe	0xe008088b78b0	0x41c	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\WINDOWS\CURRENTVERSION\EXPLORER\FOLDERDESCRIPTIONS\{905E63B6-C1BF-494E-B29C-65B732D3D21A}\PROPERTYBAG
+1764	powershell.exe	0xe00806b828d0	0x420	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\WINDOWS\CURRENTVERSION\EXPLORER\FOLDERDESCRIPTIONS\{1AC14E77-02E7-4E5D-B744-2EB1AE5198B7}\PROPERTYBAG
+1764	powershell.exe	0xbd0cab94c420	0x424	File	0x120089	\Device\HarddiskVolume3\Windows\Microsoft.NET\assembly\GAC_MSIL\System.Numerics\v4.0_4.0.0.0__b77a5c561934e089\System.Numerics.dll
+1764	powershell.exe	0xe008088b8350	0x428	Key	0x20019	MACHINE\SYSTEM\CONTROLSET001\SERVICES\CRYPT32
+1764	powershell.exe	0xe00806b827c0	0x42c	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\CRYPTOGRAPHY\OID\ENCODINGTYPE 0\CERTDLLCREATECERTIFICATECHAINENGINE\CONFIG
+1764	powershell.exe	0xe0080b78f430	0x430	Section	0xf0005	-
+1764	powershell.exe	0xbd0cab7c3980	0x434	File	0x120089	\Device\HarddiskVolume3\Windows\Microsoft.NET\assembly\GAC_MSIL\Microsoft.PowerShell.ConsoleHost.Resources\v4.0_3.0.0.0_fr_31bf3856ad364e35\Microsoft.PowerShell.ConsoleHost.Resources.dll
+1764	powershell.exe	0xbd0cabe5d4b0	0x438	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cac064ef0	0x43c	Mutant	0x1f0001	-
+1764	powershell.exe	0xbd0cac02ff60	0x440	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0650d0	0x444	Mutant	0x1f0001	-
+1764	powershell.exe	0xbd0cac02fde0	0x448	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac030060	0x44c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabe5c5d0	0x450	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca8dfda00	0x454	IRTimer	0x100003	-
+1764	powershell.exe	0xbd0cab850ee0	0x458	File	0x120089	\Device\NamedPipe\
+1764	powershell.exe	0xbd0cabe5d2f0	0x45c	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca54dd3e0	0x460	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cabe5cf80	0x464	IoCompletion	0x1f0003	-
+1764	powershell.exe	0xbd0ca989a060	0x468	TpWorkerFactory	0xf00ff	-
+1764	powershell.exe	0xbd0cac202200	0x46c	IRTimer	0x100002	-
+1764	powershell.exe	0xbd0ca54dbab0	0x470	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cac2031f0	0x474	IRTimer	0x100002	-
+1764	powershell.exe	0xbd0ca54dc130	0x478	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xe0080b164cd0	0x47c	Key	0xf003f	USER
+1764	powershell.exe	0xe008088bcb90	0x480	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\ENTERPRISECERTIFICATES\DISALLOWED
+1764	powershell.exe	0xe008088ba550	0x484	Key	0x20019	USER\.DEFAULT\SOFTWARE\MICROSOFT\SYSTEMCERTIFICATES\CA
+1764	powershell.exe	0xe0080b166320	0x488	Key	0x20019	USER\.DEFAULT
+1764	powershell.exe	0xe0080b167310	0x48c	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\SYSTEMCERTIFICATES\CA
+1764	powershell.exe	0xbd0cabe2c590	0x490	EtwRegistration	0x804	-
+1764	powershell.exe	0xe008088bdc90	0x494	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\SYSTEMCERTIFICATES\DISALLOWED
+1764	powershell.exe	0xe0080b168630	0x498	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\ENTERPRISECERTIFICATES\ROOT
+1764	powershell.exe	0xe0080b165aa0	0x49c	Key	0x20019	USER\.DEFAULT\SOFTWARE\MICROSOFT\SYSTEMCERTIFICATES\ROOT
+1764	powershell.exe	0xe008088bc750	0x4a0	Key	0x20019	USER\.DEFAULT\SOFTWARE\MICROSOFT\SYSTEMCERTIFICATES\TRUSTEDPEOPLE
+1764	powershell.exe	0xe008088bc530	0x4a4	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\ENTERPRISECERTIFICATES\CA
+1764	powershell.exe	0xe00803f825b0	0x4a8	Key	0x20019	USER\.DEFAULT\SOFTWARE\MICROSOFT\SYSTEMCERTIFICATES\DISALLOWED
+1764	powershell.exe	0xe00806b82e20	0x4ac	Key	0x20019	USER\.DEFAULT
+1764	powershell.exe	0xe008088bcec0	0x4b0	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\SYSTEMCERTIFICATES\SMARTCARDROOT
+1764	powershell.exe	0xbd0cabe5dad0	0x4b4	EtwRegistration	0x804	-
+1764	powershell.exe	0xe00806b82f30	0x4b8	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\SYSTEMCERTIFICATES\ROOT
+1764	powershell.exe	0xe008088be510	0x4bc	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\SYSTEMCERTIFICATES\AUTHROOT
+1764	powershell.exe	0xe0080b1817d0	0x4c0	Key	0x20019	USER\.DEFAULT\SOFTWARE\MICROSOFT\SYSTEMCERTIFICATES\SMARTCARDROOT
+1764	powershell.exe	0xbd0cabe5d670	0x4c4	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cab7bb920	0x4c8	File	0x120089	\Device\HarddiskVolume3\Windows\Microsoft.NET\assembly\GAC_MSIL\System.Numerics\v4.0_4.0.0.0__b77a5c561934e089\System.Numerics.dll
+1764	powershell.exe	0xbd0cabe5d590	0x4cc	EtwRegistration	0x804	-
+1764	powershell.exe	0xe008074a6af0	0x4d0	Key	0x20019	USER\.DEFAULT
+1764	powershell.exe	0xbd0ca5fce2e0	0x4d4	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xe00807470a10	0x4d8	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\SYSTEMCERTIFICATES\TRUSTEDPEOPLE
+1764	powershell.exe	0xe00806b816c0	0x4dc	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\ENTERPRISECERTIFICATES\TRUSTEDPEOPLE
+1764	powershell.exe	0xbd0ca54dd580	0x4e0	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cac0309e0	0x4e4	Event	0x1f0003	-
+1764	powershell.exe	0xe00807497690	0x4e8	Key	0x20019	USER\.DEFAULT\SOFTWARE\MICROSOFT\SYSTEMCERTIFICATES\TRUST
+1764	powershell.exe	0xbd0cac030360	0x4ec	Event	0x1f0003	-
+1764	powershell.exe	0xe008074a2910	0x4f0	Key	0x20019	USER\.DEFAULT
+1764	powershell.exe	0xe00806123190	0x4f4	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\SYSTEMCERTIFICATES\TRUST
+1764	powershell.exe	0xbd0cac0300e0	0x4f8	Event	0x1f0003	-
+1764	powershell.exe	0xe008088bd520	0x4fc	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\ENTERPRISECERTIFICATES\TRUST
+1764	powershell.exe	0xbd0cac02f7e0	0x500	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac02f3e0	0x504	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca54dcaf0	0x508	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cac02f560	0x50c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac030f60	0x510	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca54dcf00	0x514	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cac030ae0	0x518	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac030a60	0x51c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca54dd0a0	0x520	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cac030d60	0x524	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac030de0	0x528	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac030560	0x52c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac030560	0x530	Event	0x1f0003	-
+1764	powershell.exe	0xe00806123900	0x534	Key	0x20019	MACHINE\SOFTWARE\POLICIES\MICROSOFT\SYSTEMCERTIFICATES
+1764	powershell.exe	0xbd0cac030960	0x538	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0307e0	0x53c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca54ddda0	0x540	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cac0302e0	0x544	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac030c60	0x548	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca54dd8c0	0x54c	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cac030860	0x550	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0306e0	0x554	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca54dda60	0x558	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cac031060	0x55c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0305e0	0x560	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac030fe0	0x564	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac030fe0	0x568	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca54ddb30	0x56c	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xe008074a5d20	0x570	Key	0x20019	USER\.DEFAULT\SOFTWARE\POLICIES\MICROSOFT\SYSTEMCERTIFICATES
+1764	powershell.exe	0xbd0cac030460	0x574	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac030b60	0x578	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0308e0	0x57c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca54dd990	0x580	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cac030ee0	0x584	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0310e0	0x588	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca54dd4b0	0x58c	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cac030be0	0x590	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac030660	0x594	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0304e0	0x598	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca54ddcd0	0x59c	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cac030760	0x5a0	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac030ce0	0x5a4	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca54dd650	0x5a8	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cac031160	0x5ac	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca88367c0	0x5b0	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cac030e60	0x5b4	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca8837f50	0x5b8	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cac030260	0x5bc	Event	0x1f0003	-
+1764	powershell.exe	0xbd0caa780f20	0x5c0	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cac0301e0	0x5c4	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0303e0	0x5c8	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0318e0	0x5cc	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac031c60	0x5d0	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0320e0	0x5d4	Event	0x1f0003	-
+1764	powershell.exe	0xe0080b78ecb0	0x5d8	Section	0xf0005	-
+1764	powershell.exe	0xbd0cac0311e0	0x5dc	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac031560	0x5e0	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac031ce0	0x5e4	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca8836960	0x5e8	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cac031760	0x5ec	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac031be0	0x5f0	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac031de0	0x5f4	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca8837e80	0x5f8	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cac0315e0	0x5fc	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac031b60	0x600	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca8836f10	0x604	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cac031d60	0x608	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0319e0	0x60c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac031260	0x610	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbdb4e0	0x614	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca8838ab0	0x618	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0ca8838290	0x61c	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cac0312e0	0x620	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabae9080	0x624	Thread	0x1fffff	Tid 6280 Pid 1764
+1764	powershell.exe	0xbd0cabae9080	0x628	Thread	0x1fffff	Tid 6280 Pid 1764
+1764	powershell.exe	0xbd0caa7e2ee0	0x630	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbe1a60	0x634	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac202420	0x638	IRTimer	0x100003	-
+1764	powershell.exe	0xbd0ca5fe2080	0x63c	Thread	0x1fffff	Tid 3636 Pid 1764
+1764	powershell.exe	0xbd0cab7c0720	0x640	File	0x100001	\Device\HarddiskVolume3\Windows\System32\fr-FR\crypt32.dll.mui
+1764	powershell.exe	0xbd0ca9f79760	0x644	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbda860	0x648	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac036b60	0x64c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac024be0	0x650	Event	0x1f0003	-
+1764	powershell.exe	0xbd0caa572080	0x654	Thread	0x1fffff	Tid 3376 Pid 1764
+1764	powershell.exe	0xbd0cabbe0be0	0x658	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca5dfb080	0x65c	Thread	0x1fffff	Tid 484 Pid 1764
+1764	powershell.exe	0xbd0cab948e80	0x660	File	0x12019f	\Device\ConDrv\CurrentOut
+1764	powershell.exe	0xbd0cabc2f5d0	0x664	Semaphore	0x1f0003	SM0:1764:120:WilError_03_p0
+1764	powershell.exe	0xe00803a141d0	0x668	Key	0x1	USER\.DEFAULT\SOFTWARE\MICROSOFT\WINDOWS\CURRENTVERSION\EXPLORER
+1764	powershell.exe	0xbd0cabe4f750	0x66c	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cac032d60	0x670	Event	0x1f0003	-
+1764	powershell.exe	0xe0080b790650	0x674	Section	0xf0005	-
+1764	powershell.exe	0xbd0cac037060	0x678	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac036ee0	0x67c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac036760	0x680	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac031f60	0x684	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac032160	0x688	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cab95a600	0x68c	File	0x120089	\Device\HarddiskVolume3\Windows\Microsoft.NET\assembly\GAC_MSIL\mscorlib.resources\v4.0_4.0.0.0_fr_b77a5c561934e089\mscorlib.resources.dll
+1764	powershell.exe	0xbd0cab7c3300	0x690	File	0x1a019f	\Device\NamedPipe\PSHost.134422688536262754.1764.DefaultAppDomain.powershell
+1764	powershell.exe	0xbd0ca4962490	0x694	Mutant	0x1f0001	SM0:1764:120:WilError_03
+1764	powershell.exe	0xbd0cabc30cf0	0x698	Semaphore	0x1f0003	SM0:1764:120:WilError_03_p0h
+1764	powershell.exe	0xbd0cabe5dd70	0x69c	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca893c0d0	0x6a0	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cac031e60	0x6a4	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac032560	0x6a8	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac032b60	0x6ac	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cab5db080	0x6b0	Thread	0x1fffff	Tid 2380 Pid 1764
+1764	powershell.exe	0xbd0cac032860	0x6b4	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0321e0	0x6b8	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac032260	0x6bc	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0329e0	0x6c0	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0a4080	0x6c4	Thread	0x1fffff	Tid 5176 Pid 1764
+1764	powershell.exe	0xbd0cac031ae0	0x6c8	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabe5cbf0	0x6cc	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca9598fe0	0x6d0	Semaphore	0x1f0003	-
+1764	powershell.exe	0xbd0cac032360	0x6d4	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac034b60	0x6d8	Semaphore	0x1f0003	-
+1764	powershell.exe	0xbd0cac035f60	0x6dc	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cab7bc2e0	0x6e0	File	0x12019f	\Device\ConDrv\Output
+1764	powershell.exe	0xbd0ca893bc70	0x6e4	EtwRegistration	0x804	-
+1764	powershell.exe	0xe0080bb44210	0x6e8	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\WINDOWS\CURRENTVERSION\EXPLORER\FOLDERDESCRIPTIONS\{FDD39AD0-238F-46AF-ADB4-6C85480369C7}\PROPERTYBAG
+1764	powershell.exe	0xbd0cac036be0	0x6ec	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabe62ed0	0x6f0	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca893b1f0	0x6f4	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cac036560	0x6f8	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac035460	0x6fc	Semaphore	0x100003	-
+1764	powershell.exe	0xbd0cabe61b90	0x700	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca893c610	0x704	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cac0353e0	0x708	Semaphore	0x100003	-
+1764	powershell.exe	0xbd0cac0e5b00	0x70c	ALPC Port	0x1f0001	-
+1764	powershell.exe	0xbd0cac032060	0x710	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca5f5dcd0	0x714	ALPC Port	0x1f0001	-
+1764	powershell.exe	0xbd0cac0314e0	0x718	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac031860	0x720	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca5e0c080	0x724	Thread	0x1fffff	Tid 7156 Pid 1764
+1764	powershell.exe	0xbd0cac035ae0	0x728	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac035be0	0x72c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac035c60	0x730	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac035e60	0x734	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0360e0	0x738	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac035ee0	0x73c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac036060	0x740	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac036e60	0x744	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0362e0	0x748	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0368e0	0x74c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac036ae0	0x750	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac036960	0x754	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca9157080	0x758	Thread	0x1fffff	Tid 5356 Pid 1764
+1764	powershell.exe	0xbd0cac0326e0	0x75c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca893cc40	0x760	IoCompletion	0x1f0003	-
+1764	powershell.exe	0xbd0cac0343e0	0x764	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca9157080	0x768	Thread	0x1fffff	Tid 5356 Pid 1764
+1764	powershell.exe	0xbd0cabe61c70	0x76c	EtwRegistration	0x804	-
+1764	powershell.exe	0xe0080893b6d0	0x770	Section	0x4	NLS_CodePage_1252_3_2_0_0
+1764	powershell.exe	0xbd0cabe4d450	0x774	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe17a70	0x778	TpWorkerFactory	0xf00ff	-
+1764	powershell.exe	0xe0080bb43dd0	0x77c	Key	0x20019	MACHINE\SOFTWARE\POLICIES\MICROSOFT
+1764	powershell.exe	0xe0080bb44dc0	0x780	Key	0x20019	MACHINE\SOFTWARE\POLICIES\MICROSOFT\WINDOWS DEFENDER\POLICY MANAGER
+1764	powershell.exe	0xe0080bb44ed0	0x784	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\WINDOWS DEFENDER
+1764	powershell.exe	0xe0080bb45310	0x788	Key	0x20019	MACHINE\SOFTWARE\MICROSOFT\WINDOWS DEFENDER
+1764	powershell.exe	0xbd0cac026960	0x78c	Event	0x1f0003	-
+1764	powershell.exe	0xe0080bb43ee0	0x790	Key	0x10	MACHINE\SOFTWARE\POLICIES\MICROSOFT\WINDOWS DEFENDER\POLICY MANAGER
+1764	powershell.exe	0xbd0ca8843550	0x794	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0ca88436f0	0x798	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cac0266e0	0x79c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca883cd50	0x7a0	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xe0080bb44100	0x7a4	Key	0x10	MACHINE\SOFTWARE\MICROSOFT\WINDOWS DEFENDER
+1764	powershell.exe	0xbd0cac0269e0	0x7a8	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0269e0	0x7ac	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac027160	0x7b0	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac031fe0	0x7b4	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac056a30	0x7b8	Mutant	0x1f0001	-
+1764	powershell.exe	0xbd0caa250080	0x7bc	Thread	0x1fffff	Tid 772 Pid 1764
+1764	powershell.exe	0xbd0cac026ce0	0x7c0	Semaphore	0x1f0003	-
+1764	powershell.exe	0xbd0ca9172280	0x7c4	Process	0x100000	MsMpEng.exe Pid 3752
+1764	powershell.exe	0xbd0ca939f3a0	0x7c8	Event	0x100000	MpSvcEvent-9C5259BF-AFFA-72A9-9DAC-5011567C2A42
+1764	powershell.exe	0xbd0cac09ea80	0x7cc	ALPC Port	0x1f0001	-
+1764	powershell.exe	0xbd0ca8843f10	0x7d0	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0ca8844db0	0x7d4	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0caa250080	0x7d8	Thread	0x1fffff	Tid 772 Pid 1764
+1764	powershell.exe	0xbd0cac026a60	0x7dc	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac027060	0x7e0	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac027360	0x7e4	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac027260	0x7e8	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac202970	0x7ec	IRTimer	0x100002	-
+1764	powershell.exe	0xbd0cabe4d6f0	0x7f0	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cac032a60	0x7f4	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabe4cf00	0x7f8	IoCompletion	0x1f0003	-
+1764	powershell.exe	0xbd0caa1b3760	0x7fc	ALPC Port	0x1f0001	-
+1764	powershell.exe	0xbd0cabe4f9f0	0x804	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cac031ee0	0x808	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac031960	0x80c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac031a60	0x810	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac031360	0x814	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0253e0	0x818	Event	0x1f0003	-
+1764	powershell.exe	0xbd0caa776480	0x81c	WaitCompletionPacket	0x1	-
+1764	powershell.exe	0xbd0cabe4eb10	0x820	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca91fc160	0x824	IRTimer	0x100003	-
+1764	powershell.exe	0xbd0cabe4cb80	0x828	IoCompletion	0x1f0003	-
+1764	powershell.exe	0xbd0cac027ce0	0x82c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0277e0	0x830	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbdf360	0x834	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0273e0	0x838	Event	0x1f0003	-
+1764	powershell.exe	0xbd0caa711740	0x83c	File	0x100080	\Device\Nsi
+1764	powershell.exe	0xbd0cac027860	0x840	Event	0x1f0003	-
+1764	powershell.exe	0xe00804ab06f0	0x844	Token	0xf01ff	-
+1764	powershell.exe	0xbd0cac026760	0x848	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac203960	0x84c	IRTimer	0x100002	-
+1764	powershell.exe	0xbd0cabe4fbb0	0x850	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe4d610	0x854	EtwRegistration	0x804	-
+1764	powershell.exe	0xe0080bb45200	0x858	Key	0x8	USER\.DEFAULT\SOFTWARE\MICROSOFT\WINDOWS NT\CURRENTVERSION
+1764	powershell.exe	0xbd0cac027d60	0x85c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabe4ea30	0x860	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe4fad0	0x864	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0ca8974080	0x868	Thread	0x1fffff	Tid 2244 Pid 1764
+1764	powershell.exe	0xbd0cabe4d530	0x86c	EtwRegistration	0x804	-
+1764	powershell.exe	0xe00804ab06f0	0x870	Token	0xf01ff	-
+1764	powershell.exe	0xbd0caadb0d60	0x874	Event	0x1f0003	-
+1764	powershell.exe	0xe0080b789ad0	0x878	Section	0xf001f	-
+1764	powershell.exe	0xbd0ca8974080	0x87c	Thread	0x1fffff	Tid 2244 Pid 1764
+1764	powershell.exe	0xbd0cac202860	0x880	IRTimer	0x100003	-
+1764	powershell.exe	0xbd0cac0324e0	0x884	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac0325e0	0x888	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca9718080	0x88c	Thread	0x1fffff	Tid 5664 Pid 1764
+1764	powershell.exe	0xbd0cac203a70	0x890	IRTimer	0x100003	-
+1764	powershell.exe	0xbd0ca5ff0080	0x894	Thread	0x1fffff	Tid 7136 Pid 1764
+1764	powershell.exe	0xbd0cac202530	0x898	IRTimer	0x100003	-
+1764	powershell.exe	0xbd0cac032660	0x89c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac032760	0x8a0	Event	0x1f0003	-
+1764	powershell.exe	0xbd0caa20b080	0x8a4	Thread	0x1fffff	Tid 1780 Pid 1764
+1764	powershell.exe	0xbd0cac202ec0	0x8a8	IRTimer	0x100003	-
+1764	powershell.exe	0xbd0cac032be0	0x8ac	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac032ee0	0x8b0	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca8974080	0x8b4	Thread	0x1fffff	Tid 2244 Pid 1764
+1764	powershell.exe	0xbd0cac032e60	0x8b8	Event	0x1f0003	-
+1764	powershell.exe	0xe0080bb43770	0x8bc	Key	0xf003f	MACHINE\SYSTEM\CONTROLSET001\SERVICES\WINSOCK2\PARAMETERS\PROTOCOL_CATALOG9
+1764	powershell.exe	0xbd0cac032de0	0x8c0	Event	0x1f0003	-
+1764	powershell.exe	0xe0080bb44a90	0x8c4	Key	0xf003f	MACHINE\SYSTEM\CONTROLSET001\SERVICES\WINSOCK2\PARAMETERS\NAMESPACE_CATALOG5
+1764	powershell.exe	0xe00804ab06f0	0x8c8	Token	0x8	-
+1764	powershell.exe	0xbd0cac032f60	0x8cc	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca8974080	0x8d0	Thread	0x1fffff	Tid 2244 Pid 1764
+1764	powershell.exe	0xbd0cac032c60	0x8d4	Semaphore	0x100003	-
+1764	powershell.exe	0xbd0cac032ce0	0x8d8	Semaphore	0x100003	-
+1764	powershell.exe	0xbd0cabbe0560	0x8dc	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca9f7b460	0x8e0	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabe4d7d0	0x8e4	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cabe4ef70	0x8e8	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cac0328e0	0x8ec	Event	0x1f0003	-
+1764	powershell.exe	0xe0080bb43220	0x8f0	Key	0x20019	MACHINE\SYSTEM\CONTROLSET001\SERVICES\TCPIP\PARAMETERS\INTERFACES
+1764	powershell.exe	0xe0080bb43660	0x8f4	Key	0x20019	MACHINE\SYSTEM\CONTROLSET001\SERVICES\TCPIP6\PARAMETERS\INTERFACES
+1764	powershell.exe	0xbd0cac0a4ce0	0x8f8	ALPC Port	0x1f0001	-
+1764	powershell.exe	0xbd0cabe4fd70	0x904	EtwRegistration	0x804	-
+1764	powershell.exe	0xbd0cac034460	0x908	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca9f82460	0x90c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabe51980	0x910	IoCompletion	0x1f0003	-
+1764	powershell.exe	0xbd0caa7c8ee0	0x914	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac1020c0	0x918	Thread	0x1fffff	Tid 3028 Pid 1764
+1764	powershell.exe	0xbd0ca9b42b60	0x91c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca9f6a090	0x920	IRTimer	0x100003	-
+1764	powershell.exe	0xbd0ca9b42360	0x924	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac1020c0	0x928	Thread	0x1fffff	Tid 3028 Pid 1764
+1764	powershell.exe	0xbd0ca9b421e0	0x92c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca9f825e0	0x930	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca9751080	0x934	Thread	0x1fffff	Tid 2332 Pid 1764
+1764	powershell.exe	0xbd0cac6f0080	0x938	Thread	0x1fffff	Tid 276 Pid 1764
+1764	powershell.exe	0xbd0ca91fb5b0	0x93c	IRTimer	0x100003	-
+1764	powershell.exe	0xbd0ca5fe2080	0x940	Thread	0x1fffff	Tid 3636 Pid 1764
+1764	powershell.exe	0xbd0ca9f67d80	0x944	IRTimer	0x100003	-
+1764	powershell.exe	0xbd0ca9f7d960	0x948	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca9f7d9e0	0x94c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca80f4080	0x950	Thread	0x1fffff	Tid 7412 Pid 1764
+1764	powershell.exe	0xbd0ca9f69c50	0x954	IRTimer	0x100003	-
+1764	powershell.exe	0xbd0cac0255e0	0x958	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cabbda8e0	0x96c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0caa213fe0	0x97c	Event	0x1f0003	-
+1764	powershell.exe	0xbd0caa7e1f60	0x980	Event	0x1f0003	-
+1764	powershell.exe	0xbd0caa7de760	0x990	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca5dfb080	0x994	Thread	0x1fffff	Tid 484 Pid 1764
+1764	powershell.exe	0xbd0cac6f0080	0x998	Thread	0x1fffff	Tid 276 Pid 1764
+1764	powershell.exe	0xbd0cac0241e0	0x9a0	Event	0x1f0003	-
+1764	powershell.exe	0xbd0ca5fe2080	0x9a4	Thread	0x1fffff	Tid 3636 Pid 1764
+1764	powershell.exe	0xbd0caa7c7ae0	0x9a8	Event	0x1f0003	-
+1764	powershell.exe	0xbd0cac1020c0	0x9ac	Thread	0x1fffff	Tid 3028 Pid 1764
+1764	powershell.exe	0xbd0ca3ec9040	0x9b4	Thread	0x1fffff	Tid 880 Pid 1764

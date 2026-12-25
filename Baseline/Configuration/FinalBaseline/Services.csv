@@ -1,0 +1,3 @@
+"Name","Status","StartType"
+"SplunkForwarder","Running","Automatic"
+"Sysmon64","Running","Automatic"

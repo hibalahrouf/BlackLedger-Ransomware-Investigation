@@ -1,0 +1,27 @@
+﻿TreeDepth,Offset,FileFullPath,File output
+0,0xdc071e25f000,,Disabled
+0,0xdc071e282000,\\REGISTRY\\MACHINE\\SYSTEM,Disabled
+0,0xdc071e2a6000,\\REGISTRY\\MACHINE\\HARDWARE,Disabled
+0,0xdc071ee59000,\\SystemRoot\\System32\\Config\\SECURITY,Disabled
+0,0xdc071ee5f000,\\SystemRoot\\System32\\Config\\DEFAULT,Disabled
+0,0xdc071ee5d000,\\SystemRoot\\System32\\Config\\SAM,Disabled
+0,0xdc071ee5b000,\\SystemRoot\\System32\\Config\\SOFTWARE,Disabled
+0,0xdc0721f2d000,\\Device\\HarddiskVolume1\\EFI\\Microsoft\\Boot\\BCD,Disabled
+0,0xdc0722382000,\\??\\C:\\Windows\\ServiceProfiles\\NetworkService\\NTUSER.DAT,Disabled
+0,0xdc0722632000,\\SystemRoot\\System32\\Config\\BBI,Disabled
+0,0xdc07226d3000,\\??\\C:\\Windows\\ServiceProfiles\\LocalService\\NTUSER.DAT,Disabled
+0,0xdc0723ef9000,\\??\\C:\\Windows\\ServiceProfiles\\NetworkService\\AppData\\Local\\Microsoft\\Windows\\DeliveryOptimization\\State\\dosvcState.dat,Disabled
+0,0xdc07246b5000,\\??\\C:\\Users\\windows10\\ntuser.dat,Disabled
+0,0xdc07247cc000,\\??\\C:\\Users\\windows10\\AppData\\Local\\Microsoft\\Windows\\UsrClass.dat,Disabled
+0,0xdc0725010000,\\??\\C:\\Windows\\ServiceProfiles\\SplunkForwarder\\ntuser.dat,Disabled
+0,0xdc0725110000,\\??\\C:\\Windows\\ServiceProfiles\\SplunkForwarder\\AppData\\Local\\Microsoft\\Windows\\UsrClass.dat,Disabled
+0,0xdc071e650000,\\??\\C:\\Windows\\AppCompat\\Programs\\Amcache.hve,Disabled
+0,0xdc071ec84000,\\??\\C:\\ProgramData\\Microsoft\\Windows\\AppRepository\\Packages\\Microsoft.Windows.StartMenuExperienceHost_10.0.19041.3636_neutral_neutral_cw5n1h2txyewy\\ActivationStore.dat,Disabled
+0,0xdc0725c75000,\\??\\C:\\Users\\windows10\\AppData\\Local\\Packages\\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\\Settings\\settings.dat,Disabled
+0,0xdc0725c9b000,\\??\\C:\\ProgramData\\Microsoft\\Windows\\AppRepository\\Packages\\Microsoft.Windows.Search_1.14.10.19041_neutral_neutral_cw5n1h2txyewy\\ActivationStore.dat,Disabled
+0,0xdc07274eb000,\\??\\C:\\Users\\windows10\\AppData\\Local\\Packages\\Microsoft.Windows.Search_cw5n1h2txyewy\\Settings\\settings.dat,Disabled
+0,0xdc07238c2000,\\??\\C:\\ProgramData\\Microsoft\\Windows\\AppRepository\\Packages\\Microsoft.SkypeApp_14.53.77.0_x64__kzf8qxf38zg5c\\ActivationStore.dat,Disabled
+0,0xdc0722291000,\\??\\C:\\ProgramData\\Microsoft\\Windows\\AppRepository\\Packages\\windows.immersivecontrolpanel_10.0.2.1000_neutral_neutral_cw5n1h2txyewy\\ActivationStore.dat,Disabled
+0,0xdc0728c36000,\\??\\C:\\ProgramData\\Microsoft\\Windows\\AppRepository\\Packages\\MicrosoftWindows.Client.CBS_1000.19053.1000.0_x64__cw5n1h2txyewy\\ActivationStore.dat,Disabled
+0,0xdc0724b2f000,\\??\\C:\\Users\\windows10\\AppData\\Local\\Packages\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\Settings\\settings.dat,Disabled
+

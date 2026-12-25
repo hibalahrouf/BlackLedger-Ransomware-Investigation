@@ -1,0 +1,31 @@
+DEBUT_UTC 2026-12-22T20:43:33Z
+2026-12-22T20:43:38Z PID 6968 code=0 segments=43 taille=61Mo
+2026-12-22T20:43:38Z PID 4564 code=0 segments=43 taille=61Mo
+2026-12-22T20:43:38Z PID 6396 code=0 segments=43 taille=61Mo
+2026-12-22T20:43:38Z PID 7316 code=0 segments=43 taille=61Mo
+2026-12-22T20:43:39Z PID 7464 code=0 segments=147 taille=191Mo
+2026-12-22T20:43:40Z PID 632 code=0 segments=147 taille=192Mo
+2026-12-22T20:43:40Z PID 6904 code=0 segments=147 taille=192Mo
+2026-12-22T20:43:40Z PID 2576 code=0 segments=147 taille=192Mo
+2026-12-22T20:43:42Z PID 5548 code=0 segments=43 taille=61Mo
+2026-12-22T20:43:42Z PID 672 code=0 segments=43 taille=61Mo
+2026-12-22T20:43:44Z PID 5524 code=0 segments=43 taille=61Mo
+2026-12-22T20:43:45Z PID 1504 code=0 segments=146 taille=191Mo
+2026-12-22T20:43:45Z PID 8052 code=0 segments=43 taille=61Mo
+2026-12-22T20:43:45Z PID 3020 code=0 segments=147 taille=192Mo
+2026-12-22T20:43:47Z PID 2420 code=0 segments=43 taille=61Mo
+2026-12-22T20:43:48Z PID 6436 code=0 segments=146 taille=191Mo
+2026-12-22T20:43:48Z PID 8048 code=0 segments=146 taille=191Mo
+2026-12-22T20:43:51Z PID 4036 code=0 segments=43 taille=61Mo
+2026-12-22T20:43:51Z PID 3740 code=0 segments=43 taille=61Mo
+2026-12-22T20:43:51Z PID 2220 code=0 segments=146 taille=191Mo
+2026-12-22T20:43:54Z PID 1160 code=0 segments=43 taille=61Mo
+2026-12-22T20:43:54Z PID 5772 code=0 segments=146 taille=191Mo
+2026-12-22T20:43:55Z PID 4944 code=0 segments=146 taille=191Mo
+2026-12-22T20:43:57Z PID 4304 code=0 segments=44 taille=62Mo
+2026-12-22T20:43:59Z PID 7952 code=0 segments=296 taille=390Mo
+2026-12-22T20:43:59Z PID 1016 code=0 segments=146 taille=191Mo
+2026-12-22T20:44:03Z PID 1076 code=0 segments=146 taille=191Mo
+FIN_UTC 2026-12-22T20:44:04Z
+2026-12-22T20:46:53Z PID 5316 code=0 segments=43 (rattrapage : absent de la premiere passe)
+2026-12-22T20:48:45Z PID 7952 : extrait deux fois (essai puis passe complete), 148 doublons identiques retires, 148 segments conserves

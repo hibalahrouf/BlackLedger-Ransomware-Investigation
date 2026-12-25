@@ -1,0 +1,11 @@
+DEBUT_UTC 2026-12-22T20:47:01+00:00
+151648 candidates, 2444246 essais, 1 succes
+{
+ "chaine": "AtlasFinance_BlackLedger_2024!",
+ "derivation": "SHA-256",
+ "algo": "AES-GCM-256",
+ "disposition": "nonce|donnees|tag",
+ "cle": "1538f27f31d3b6e574ec9c8ca9204168b3b7767cb103987af355d0bee7c55383",
+ "clair": "Donnee confidentielle fictive 1 - 1827330110"
+}
+FIN_UTC 2026-12-22T20:47:03+00:00

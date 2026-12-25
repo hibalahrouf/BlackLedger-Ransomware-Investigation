@@ -1,0 +1,31 @@
+DEBUT_UTC 2026-12-22T20:44:05+00:00
+PID 7464      200 Mo lus   121193 chaines distinctes
+PID 6968       63 Mo lus    19464 chaines distinctes
+PID 6396       63 Mo lus    19538 chaines distinctes
+PID 4564       63 Mo lus    19463 chaines distinctes
+PID 7316       63 Mo lus    19464 chaines distinctes
+PID 632       201 Mo lus   120820 chaines distinctes
+PID 6904      201 Mo lus   121709 chaines distinctes
+PID 2576      201 Mo lus   121874 chaines distinctes
+PID 3020      201 Mo lus   120624 chaines distinctes
+PID 5548       63 Mo lus    19496 chaines distinctes
+PID 1504      200 Mo lus   120811 chaines distinctes
+PID 672        63 Mo lus    19474 chaines distinctes
+PID 5524       63 Mo lus    19445 chaines distinctes
+PID 6436      200 Mo lus   120425 chaines distinctes
+PID 8048      200 Mo lus   121031 chaines distinctes
+PID 8052       63 Mo lus    19571 chaines distinctes
+PID 2220      200 Mo lus   121589 chaines distinctes
+PID 2420       63 Mo lus    19602 chaines distinctes
+PID 5772      200 Mo lus   120831 chaines distinctes
+PID 3740       63 Mo lus    19527 chaines distinctes
+PID 4944      200 Mo lus   121633 chaines distinctes
+PID 4036       63 Mo lus    19588 chaines distinctes
+PID 1016      200 Mo lus   121540 chaines distinctes
+PID 1160       63 Mo lus    19530 chaines distinctes
+PID 1076      200 Mo lus   122262 chaines distinctes
+PID 4304       65 Mo lus    19601 chaines distinctes
+PID 7952      408 Mo lus   121390 chaines distinctes
+TOTAL chaines distinctes 151628
+FIN_UTC 2026-12-22T20:45:20+00:00
+2026-12-22T20:47:00+00:00 PID 5316 63 Mo lus 19454 chaines ; TOTAL 151628 -> 151648

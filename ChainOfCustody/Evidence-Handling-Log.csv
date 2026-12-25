@@ -1,0 +1,2 @@
+﻿OperationID,EvidenceID,Operation,OperationUTC,Operator,SourcePath,DestinationPath,SHA256,Result,Notes
+"OP-001","VAL-NET-001","Evidence copy via SCP and SHA256 verification","Exact transfer time not recorded","Investigation team","192.168.56.30:/var/forensics/pcap/validation/preincident-20261220T164000Z.pcap","D:\BlackLedger\Validation\Network\preincident-20261220T164000Z.pcap","9C057B360F88FE0EB79C1276A8FD0732E9481DC9025B699A31B8B7CDEEB7B9AA","PASS","Transferred through temporary staging copy; original retained on SOC; retrospective documentation"

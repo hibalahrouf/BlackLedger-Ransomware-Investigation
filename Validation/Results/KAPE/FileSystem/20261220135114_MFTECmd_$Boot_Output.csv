@@ -1,0 +1,2 @@
+﻿EntryPoint,Signature,BytesPerSector,SectorsPerCluster,ClusterSize,ReservedSectors,TotalSectors,MftClusterBlockNumber,MftMirrClusterBlockNumber,MftEntrySize,IndexEntrySize,VolumeSerialNumberRaw,VolumeSerialNumber,VolumeSerialNumber32,VolumeSerialNumber32Reverse,SectorSignature,SourceFile
+0xEB 0x52 0x90,"NTFS    ",512,8,4096,0,61523698,786432,2,1024,4096,0xF23A79173A78D9D5,D5 D9 78 3A 17 79 3A F2,D5 D9 78 3A,3A 78 D9 D5,55 AA,D:\BlackLedger\Validation\Artifacts\F\$Boot

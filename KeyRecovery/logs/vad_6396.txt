@@ -1,0 +1,49 @@
+Volatility 3 Framework 2.28.2
+
+PID	Process	Offset	Start VPN	End VPN	Tag	Protection	CommitCharge	PrivateMemory	Parent	File	File output
+
+6396	a.exe	0xffffbd0caa90c3a0	0x7df5f1b50000	0x7df5f1b50fff	Vad 	PAGE_READONLY	0	0	0x0	N/A	pid.6396.vad.0x7df5f1b50000-0x7df5f1b50fff.dmp
+6396	a.exe	0xffffbd0ca8fc01b0	0x28647d40000	0x28647e3ffff	VadS	PAGE_READWRITE	58	1	0xffffbd0caa90c3a0	N/A	pid.6396.vad.0x28647d40000-0x28647e3ffff.dmp
+6396	a.exe	0xffffbd0caa90c760	0x28647b60000	0x28647b63fff	Vad 	PAGE_READONLY	0	0	0xffffbd0ca8fc01b0	N/A	pid.6396.vad.0x28647b60000-0x28647b63fff.dmp
+6396	a.exe	0xffffbd0ca8fbf760	0xe2a1200000	0xe2a13effff	VadS	PAGE_READWRITE	16	1	0xffffbd0caa90c760	N/A	pid.6396.vad.0xe2a1200000-0xe2a13effff.dmp
+6396	a.exe	0xffffbd0ca8fbf8a0	0x7ffe4000	0x7ffe4fff	VadS	PAGE_READONLY	1	1	0xffffbd0ca8fbf760	N/A	pid.6396.vad.0x7ffe4000-0x7ffe4fff.dmp
+6396	a.exe	0xffffbd0ca8fbfcb0	0x7ffe0000	0x7ffe0fff	VadS	PAGE_READONLY	1	1	0xffffbd0ca8fbf8a0	N/A	pid.6396.vad.0x7ffe0000-0x7ffe0fff.dmp
+6396	a.exe	0xffffbd0ca8fbfee0	0xe2a1000000	0xe2a11fffff	VadS	PAGE_READWRITE	3	1	0xffffbd0ca8fbf8a0	N/A	pid.6396.vad.0xe2a1000000-0xe2a11fffff.dmp
+6396	a.exe	0xffffbd0caa4bdc60	0x28647b30000	0x28647b3cfff	VadS	PAGE_READWRITE	2	1	0xffffbd0ca8fbf760	N/A	pid.6396.vad.0x28647b30000-0x28647b3cfff.dmp
+6396	a.exe	0xffffbd0caa90e4c0	0x28647b20000	0x28647b2ffff	Vad 	PAGE_READWRITE	0	0	0xffffbd0caa4bdc60	N/A	pid.6396.vad.0x28647b20000-0x28647b2ffff.dmp
+6396	a.exe	0xffffbd0caa90c8a0	0x28647b40000	0x28647b5cfff	Vad 	PAGE_READONLY	0	0	0xffffbd0caa4bdc60	N/A	pid.6396.vad.0x28647b40000-0x28647b5cfff.dmp
+6396	a.exe	0xffffbd0caa90dca0	0x28647c60000	0x28647c60fff	Vad 	PAGE_READONLY	0	0	0xffffbd0caa90c760	N/A	pid.6396.vad.0x28647c60000-0x28647c60fff.dmp
+6396	a.exe	0xffffbd0ca8fbf9e0	0x28647b80000	0x28647b81fff	VadS	PAGE_READWRITE	2	1	0xffffbd0caa90dca0	N/A	pid.6396.vad.0x28647b80000-0x28647b81fff.dmp
+6396	a.exe	0xffffbd0caa90c440	0x28647b70000	0x28647b72fff	Vad 	PAGE_READONLY	0	0	0xffffbd0ca8fbf9e0	N/A	pid.6396.vad.0x28647b70000-0x28647b72fff.dmp
+6396	a.exe	0xffffbd0caa90e7e0	0x28647b90000	0x28647c58fff	Vad 	PAGE_READONLY	0	0	0xffffbd0ca8fbf9e0	\Windows\System32\locale.nls	pid.6396.vad.0x28647b90000-0x28647c58fff.dmp
+6396	a.exe	0xffffbd0caa4c24e0	0x28647ca0000	0x28647cacfff	VadS	PAGE_READWRITE	1	1	0xffffbd0caa90dca0	N/A	pid.6396.vad.0x28647ca0000-0x28647cacfff.dmp
+6396	a.exe	0xffffbd0caa90e380	0x28647c80000	0x28647c80fff	Vad 	PAGE_READONLY	0	0	0xffffbd0caa4c24e0	N/A	pid.6396.vad.0x28647c80000-0x28647c80fff.dmp
+6396	a.exe	0xffffbd0caa90e600	0x28647c70000	0x28647c70fff	Vad 	PAGE_READONLY	0	0	0xffffbd0caa90e380	N/A	pid.6396.vad.0x28647c70000-0x28647c70fff.dmp
+6396	a.exe	0xffffbd0caa90f6e0	0x28647c90000	0x28647c97fff	Vad 	PAGE_READONLY	0	0	0xffffbd0caa90e380	N/A	pid.6396.vad.0x28647c90000-0x28647c97fff.dmp
+6396	a.exe	0xffffbd0caa90ea60	0x28647cc0000	0x28647cc1fff	Vad 	PAGE_READONLY	0	0	0xffffbd0caa4c24e0	N/A	pid.6396.vad.0x28647cc0000-0x28647cc1fff.dmp
+6396	a.exe	0xffffbd0caa90e740	0x7df4efa20000	0x7df4efb1ffff	Vad 	PAGE_READONLY	0	0	0xffffbd0ca8fc01b0	N/A	pid.6396.vad.0x7df4efa20000-0x7df4efb1ffff.dmp
+6396	a.exe	0xffffbd0caa90f8c0	0x28648040000	0x286481c0fff	Vad 	PAGE_READONLY	0	0	0xffffbd0caa90e740	N/A	pid.6396.vad.0x28648040000-0x286481c0fff.dmp
+6396	a.exe	0xffffbd0caa90eb00	0x28647e40000	0x2864803ffff	Vad 	PAGE_READONLY	0	0	0xffffbd0caa90f8c0	N/A	pid.6396.vad.0x28647e40000-0x2864803ffff.dmp
+6396	a.exe	0xffffbd0caa4c2030	0x286483e0000	0x286483effff	VadS	PAGE_READWRITE	7	1	0xffffbd0caa90f8c0	N/A	pid.6396.vad.0x286483e0000-0x286483effff.dmp
+6396	a.exe	0xffffbd0caa90f460	0x286481d0000	0x28648290fff	Vad 	PAGE_READONLY	0	0	0xffffbd0caa4c2030	N/A	pid.6396.vad.0x286481d0000-0x28648290fff.dmp
+6396	a.exe	0xffffbd0ca8fc0840	0x7df4efb20000	0x7df5efb3ffff	VadS	PAGE_READWRITE	0	1	0xffffbd0caa90e740	N/A	Error outputting file
+6396	a.exe	0xffffbd0ca8fc0110	0x7df5efb40000	0x7df5f1b40fff	VadS	PAGE_READWRITE	1	1	0xffffbd0ca8fc0840	N/A	pid.6396.vad.0x7df5efb40000-0x7df5f1b40fff.dmp
+6396	a.exe	0xffffbd0caa90c620	0x7ff8b5b70000	0x7ff8b5e65fff	Vad 	PAGE_EXECUTE_WRITECOPY	8	0	0xffffbd0caa90c3a0	\Windows\System32\KernelBase.dll	pid.6396.vad.0x7ff8b5b70000-0x7ff8b5e65fff.dmp
+6396	a.exe	0xffffbd0caa90b220	0x7ff7e80d0000	0x7ff7e8123fff	Vad 	PAGE_EXECUTE_WRITECOPY	7	0	0xffffbd0caa90c620	\Windows\Temp\a.exe	pid.6396.vad.0x7ff7e80d0000-0x7ff7e8123fff.dmp
+6396	a.exe	0xffffbd0caa90cee0	0x7df5f1b90000	0x7ff5f1b8ffff	Vad 	PAGE_NOACCESS	2	0	0xffffbd0caa90b220	N/A	Error outputting file
+6396	a.exe	0xffffbd0caa90d020	0x7df5f1b60000	0x7df5f1b82fff	Vad 	PAGE_READONLY	0	0	0xffffbd0caa90cee0	N/A	pid.6396.vad.0x7df5f1b60000-0x7df5f1b82fff.dmp
+6396	a.exe	0xffffbd0caa90f320	0x7ff8a4b50000	0x7ff8a4b6dfff	Vad 	PAGE_EXECUTE_WRITECOPY	2	0	0xffffbd0caa90b220	\Windows\System32\vcruntime140.dll	pid.6396.vad.0x7ff8a4b50000-0x7ff8a4b6dfff.dmp
+6396	a.exe	0xffffbd0caa90d8e0	0x7ff89e990000	0x7ff89ec29fff	Vad 	PAGE_EXECUTE_WRITECOPY	8	0	0xffffbd0caa90f320	\Windows\WinSxS\amd64_microsoft.windows.common-controls_6595b64144ccf1df_6.0.19041.3636_none_60b6a03d71f818d5\comctl32.dll	pid.6396.vad.0x7ff89e990000-0x7ff89ec29fff.dmp
+6396	a.exe	0xffffbd0caa90ed80	0x7ff8a39a0000	0x7ff8a39abfff	Vad 	PAGE_EXECUTE_WRITECOPY	2	0	0xffffbd0caa90d8e0	\Windows\System32\vcruntime140_1.dll	pid.6396.vad.0x7ff8a39a0000-0x7ff8a39abfff.dmp
+6396	a.exe	0xffffbd0caa90e2e0	0x7ff8b58f0000	0x7ff8b5a09fff	Vad 	PAGE_EXECUTE_WRITECOPY	9	0	0xffffbd0caa90f320	\Windows\System32\gdi32full.dll	pid.6396.vad.0x7ff8b58f0000-0x7ff8b5a09fff.dmp
+6396	a.exe	0xffffbd0caa90db60	0x7ff8b6b70000	0x7ff8b6c0dfff	Vad 	PAGE_EXECUTE_WRITECOPY	10	0	0xffffbd0caa90c620	\Windows\System32\msvcrt.dll	pid.6396.vad.0x7ff8b6b70000-0x7ff8b6c0dfff.dmp
+6396	a.exe	0xffffbd0caa90dd40	0x7ff8b60f0000	0x7ff8b6111fff	Vad 	PAGE_EXECUTE_WRITECOPY	2	0	0xffffbd0caa90db60	\Windows\System32\win32u.dll	pid.6396.vad.0x7ff8b60f0000-0x7ff8b6111fff.dmp
+6396	a.exe	0xffffbd0caa90d660	0x7ff8b6050000	0x7ff8b60ecfff	Vad 	PAGE_EXECUTE_WRITECOPY	7	0	0xffffbd0caa90dd40	\Windows\System32\msvcp_win.dll	pid.6396.vad.0x7ff8b6050000-0x7ff8b60ecfff.dmp
+6396	a.exe	0xffffbd0caa90e100	0x7ff8b6120000	0x7ff8b621ffff	Vad 	PAGE_EXECUTE_WRITECOPY	4	0	0xffffbd0caa90dd40	\Windows\System32\ucrtbase.dll	pid.6396.vad.0x7ff8b6120000-0x7ff8b621ffff.dmp
+6396	a.exe	0xffffbd0caa90da20	0x7ff8b6970000	0x7ff8b6a95fff	Vad 	PAGE_EXECUTE_WRITECOPY	5	0	0xffffbd0caa90e100	\Windows\System32\rpcrt4.dll	pid.6396.vad.0x7ff8b6970000-0x7ff8b6a95fff.dmp
+6396	a.exe	0xffffbd0caa90d0c0	0x7ff8b7810000	0x7ff8b78ccfff	Vad 	PAGE_EXECUTE_WRITECOPY	7	0	0xffffbd0caa90db60	\Windows\System32\kernel32.dll	pid.6396.vad.0x7ff8b7810000-0x7ff8b78ccfff.dmp
+6396	a.exe	0xffffbd0caa90df20	0x7ff8b7510000	0x7ff8b75befff	Vad 	PAGE_EXECUTE_WRITECOPY	9	0	0xffffbd0caa90d0c0	\Windows\System32\advapi32.dll	pid.6396.vad.0x7ff8b7510000-0x7ff8b75befff.dmp
+6396	a.exe	0xffffbd0caa90d840	0x7ff8b7430000	0x7ff8b74cbfff	Vad 	PAGE_EXECUTE_WRITECOPY	7	0	0xffffbd0caa90df20	\Windows\System32\sechost.dll	pid.6396.vad.0x7ff8b7430000-0x7ff8b74cbfff.dmp
+6396	a.exe	0xffffbd0caa90e060	0x7ff8b7c70000	0x7ff8b7e0dfff	Vad 	PAGE_EXECUTE_WRITECOPY	6	0	0xffffbd0caa90d0c0	\Windows\System32\user32.dll	pid.6396.vad.0x7ff8b7c70000-0x7ff8b7e0dfff.dmp
+6396	a.exe	0xffffbd0caa90d7a0	0x7ff8b7b30000	0x7ff8b7b5bfff	Vad 	PAGE_EXECUTE_WRITECOPY	4	0	0xffffbd0caa90e060	\Windows\System32\gdi32.dll	pid.6396.vad.0x7ff8b7b30000-0x7ff8b7b5bfff.dmp
+6396	a.exe	0xffffbd0caa90cd00	0x7ff8b8210000	0x7ff8b8407fff	Vad 	PAGE_EXECUTE_WRITECOPY	17	0	0xffffbd0caa90e060	\Windows\System32\ntdll.dll	pid.6396.vad.0x7ff8b8210000-0x7ff8b8407fff.dmp

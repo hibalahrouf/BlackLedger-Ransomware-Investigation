@@ -1,0 +1,2 @@
+"Tool","Algorithm","PostIncidentOccurrences","BaselineUniqueKeys","PostIncidentUniqueKeys","CommonKeys","NewCandidateKeys","RecoveryStatus"
+"Bulk Extractor 2.2.0","AES-256","29","14","16","4","12","Tested - no candidate decrypts the sample; key recovered separately (see KeyRecovery)"

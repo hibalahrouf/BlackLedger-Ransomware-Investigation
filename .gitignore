@@ -1,0 +1,31 @@
+# Gros binaires d'investigation — NE PAS versionner (images disque, mémoire, dumps)
+*.vmdk
+*.vmem
+*.vmss
+*.vmsn
+*.mem
+*.raw
+*.bin
+*.dmp
+*.iso
+*.vhd
+*.vhdx
+*.E0[0-9]
+*.E[0-9][0-9]
+*.e0[0-9]
+*.e[0-9][0-9]
+
+# Exécutables d'outils tiers (FTK Imager, KAPE, EZ Tools, Volatility, Wireshark, Bulk Extractor...)
+*.exe
+*.dll
+*.msi
+Tools/
+
+# Dépôt WMI brut et artefacts binaires volumineux
+OBJECTS.DATA
+INDEX.BTR
+MAPPING*.MAP
+
+# Divers
+.DS_Store
+Thumbs.db
